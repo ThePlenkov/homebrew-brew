@@ -1,8 +1,8 @@
 class Bro < Formula
   desc "Agent's sidekick — CLI carrying agent-workflow mechanics"
   homepage "https://github.com/ThePlenkov/bro"
-  url "https://registry.npmjs.org/@broject/bro/-/bro-0.2.5.tgz"
-  sha256 "734548d262180514cce1691c4fe811a74fb844103bf78fd984e9f1264987bdbb"
+  url "https://registry.npmjs.org/@broject/bro/-/bro-0.3.4.tgz"
+  sha256 "62d6293d907cde547712fd13d495ea1ecc19d234e5fee0b85dcfd3110e825dc4"
   license "MIT"
 
   depends_on "node"
